@@ -1,0 +1,6 @@
+{
+  "name": "볼트케어 - 전기차·하이브리드 배터리 정비 생태계",
+  "description": "전기차와 하이브리드 차량의 고전압 배터리 정밀 진단, 인증 정비소 매칭, 작업 예약, 재생 모듈 순환을 하나로 연결하는 정비 생태계 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
